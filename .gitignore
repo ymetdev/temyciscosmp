@@ -1,0 +1,5 @@
+/world/
+/logs/
+/crash-reports/
+/.mixin.out/
+user_jvm_args.txt.tmp
